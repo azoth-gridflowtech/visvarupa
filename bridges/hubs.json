@@ -249,6 +249,19 @@
       ]
     },
     {
+      "id": "canon:concept/anrishamsya",
+      "keys": [
+        "Ānṛśaṃsya"
+      ],
+      "kind": "concept",
+      "label": "Ānṛśaṃsya",
+      "origin": "auto-cross-text",
+      "packs": [
+        "mbh",
+        "ram"
+      ]
+    },
+    {
       "id": "canon:concept/anrita",
       "keys": [
         "Anṛta"
